@@ -20,6 +20,7 @@ CIRCUIT-ASSEMBLY — repository foundation
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![REUSE status](https://api.reuse.software/badge/github.com/anulum/circuit-assembly)](https://api.reuse.software/info/github.com/anulum/circuit-assembly)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17575/badge)](https://www.bestpractices.dev/projects/17575)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24982659.svg)](https://doi.org/10.5281/zenodo.24982659)
 
 Circuit Assembly is being built to design and verify die-to-package bondwire and flip-chip maps, `3Dblox`/`BoW`/`UCIe` multi-die chiplet stacks, wafer probe cards, automated-test-equipment load boards and carrier printed circuit boards — cross-checking die-backside substrate potential against conductive or insulating die-attach materials, simultaneous switching noise and electromagnetic compatibility pre-compliance — completely deterministically without AI. This checkout contains repository validation tooling and documentation only. Full foundation qualification is in progress. There is no installed package verifier, chiplet-stack planner, carrier-PCB checker or qualified record schema.
 
@@ -86,7 +87,7 @@ Every future domain artefact will carry the platform's common provenance envelop
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
-- a hosted service, released package or DOI;
+- a hosted service or released package;
 - a performed simulation, hardware measurement or sign-off verdict.
 
 ## Licence
