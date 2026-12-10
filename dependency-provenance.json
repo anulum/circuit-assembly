@@ -3739,7 +3739,7 @@
       ".github/dependabot.yml": "2230bae4a81ad94de45d1849864a0ce65578584173ab794f8b78d33b99675869",
       ".github/workflows/ci.yml": "b2ed16fe7122ee4a402d4afa79292718dc1ed6604a9f9e53dcc682596d592383",
       ".github/workflows/codeql.yml": "03622afb35508f250b6dd484e78bb304864aad8edcbd85e0e742b645ea87448c",
-      ".github/workflows/docs.yml": "c47e8f11263c9421c140f158d49f926f30e4678640fe51fe45e15f772e380f8c",
+      ".github/workflows/docs.yml": "e73127c91ddfe6179e47da93a677e19604663e81378e9958ba6dc9ed49b2a9c1",
       ".github/workflows/pre-commit.yml": "487ee7ba89cd8f84a90e9c775d1de25863c0e1ca21196611b583734203ebdb16",
       ".github/workflows/sbom.yml": "ebd80777e8b0f0e607cf08235052edab501ed8115931463afd31f17776aac9ea",
       ".github/workflows/scorecard.yml": "e90a77ad31223f800f14eb32004df30555db6932db0d1920f656a42e4bd8f477",
@@ -3752,7 +3752,7 @@
       "requirements-dev.txt": "44d6fb7962121d7f253b5780ef44448c96d2cc1209488ed7564d21495e04cb5e",
       "requirements-rejection.in": "ad1edce690fa70508b36a123e70a44fece095938a5084f3a3e0014d6d762ce72",
       "requirements-rejection.txt": "5f344c91127e20ed297cf2d86e9d245b5dc476fb16e1d47284bdc4ea57bcaa0e",
-      "workflow-provenance.json": "82bbc157f82453bc3e45c0f7897db714288462442483f27a1d30e9c4303502ac"
+      "workflow-provenance.json": "e4f21da4267bf0a6b6dd659736db2eca6f229a5e2a3c1eb47bc1abae4790c503"
     },
     "installed_metadata_sha256": {
       "mkdocs-1.6.1.dist-info/METADATA": "fc27725a75617c8fa3a63108f1086ec2149071d6f8edf790a30b586f7700b34e",
