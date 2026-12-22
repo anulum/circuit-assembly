@@ -14,10 +14,10 @@
   "qualified_owned_schema_ids": [],
   "repository_name": "CIRCUIT-ASSEMBLY",
   "tooling_python": {
-    "actual_version": "3.13.16",
+    "actual_version": "3.13.18",
     "design_baseline": "3.13",
-    "development_lock_sha256": "44d6fb7962121d7f253b5780ef44448c96d2cc1209488ed7564d21495e04cb5e",
-    "supported_range": ">=3.13.16,<3.14"
+    "development_lock_sha256": "4fe35d5b62e0cf8cb9e48d76a6f4f935f21c8c91cb9b6e16d3223bf694df5ea1",
+    "supported_range": ">=3.13.18,<3.14"
   },
   "validation_profile": {
     "id": "gotm.enterprise-repository-tier0.local-scaffold",

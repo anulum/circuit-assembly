@@ -31,6 +31,7 @@ Circuit Assembly is part of the **SC Neuromorphic Computing Systems** group (SC-
 </p>
 
 **What does not exist yet:**
+
 - a package/PCB checker, chiplet stack planner or wirebond/substrate verifier;
 - a registered runtime record schema;
 - any migrated chiplet-partitioning module or fabrication Gerber/ODB++ archive.
@@ -60,6 +61,7 @@ Circuit Assembly is part of the **SC Neuromorphic Computing Systems** group (SC-
 **Capability registration and handoffs:** Registers the assembly tool-profile manifest with Circuit Core, feeds chiplet/package outputs to Circuit Physical, Circuit Fields, Circuit Digital, Circuit Mixed-Signal, Circuit Prototyping, Circuit Lab, Circuit Manufacturing, Circuit Acceptance and AER Link Witness, and receives generic chiplet partitioning split from SC-NeuroCore.
 
 **Explicit non-claims and operating boundaries:**
+
 - Every package, chiplet-stack and board verification step works deterministically without machine learning.
 - `KiCad` (`GPL-3.0`) executes strictly as a separate child process over file boundaries.
 - Pre-compliance electromagnetic compatibility simulations and bench checks never substitute for accredited external `CE` or `FCC` testing.
@@ -67,6 +69,7 @@ Circuit Assembly is part of the **SC Neuromorphic Computing Systems** group (SC-
 ## Current tooling
 
 Repository controls inspect:
+
 - metadata and source attribution;
 - workflows and dependency alignment;
 - native documentation and repository inventory;
@@ -87,6 +90,7 @@ Every future domain artefact will carry the platform's common provenance envelop
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
+
 - a hosted service or released package;
 - a performed simulation, hardware measurement or sign-off verdict.
 
@@ -120,6 +124,7 @@ Source is licensed under [AGPL-3.0-or-later](LICENSE). A commercial licence is a
 </p>
 
 ## Text and data mining reservation
+
 The rightsholder, Miroslav Šotek (ANULUM), expressly reserves the use of the
 works in this repository for text and data mining, including the collection of
 this content for, and its use in, training, fine-tuning or evaluating machine

@@ -17,6 +17,7 @@ A silicon die that passes on-chip DRC/LVS still fails immediately if conductive 
 ## Decision
 
 **What Circuit Assembly owns:**
+
 - assembly view;
 - assembly package;
 - chiplet and 3d stack specification;
@@ -40,5 +41,6 @@ A silicon die that passes on-chip DRC/LVS still fails immediately if conductive 
 **What it cannot qualify:** unimplemented schemas, solvers, hardware or sign-off verdicts.
 
 **Architectural consequences:**
+
 - Circuit Assembly owns package, carrier-PCB, probe/load-board and chiplet-stack records between Circuit Physical and Circuit Manufacturing;
 - `KiCad` runs strictly in a separate process and 3D field solving stays in Circuit Fields.

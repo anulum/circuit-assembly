@@ -23,11 +23,13 @@ Foundation qualification is in progress.
 ## Future domain inputs
 
 **Supplied data, with no authority.** The following inputs are treated strictly as supplied data:
+
 - die pad-ring and backside-substrate records;
 - package leadframes, `3Dblox` descriptors and `KiCad` board files;
 - die-attach material datasheets and S-parameter models.
 
 They grant no authority to:
+
 - release fabrication files to an OSAT or PCB house without manufacturing approval;
 - claim regulatory `CE`/`FCC` compliance;
 - link `GPL` PCB libraries in-process or spend.

@@ -13,6 +13,7 @@ CIRCUIT-ASSEMBLY — repository foundation
 ## Current foundation
 
 **Being qualified:**
+
 - repository identity and legal texts;
 - architecture and governance;
 - native documentation;
@@ -27,12 +28,14 @@ CIRCUIT-ASSEMBLY — repository foundation
 3. **`3Dblox` / `BoW` / `UCIe` bump-mirror and lane-budget validators** plus generic chiplet-module migration from SC-NeuroCore.
 
 **Enrolled with every implementation change:**
+
 - strict native typing and linting;
 - native documentation;
 - meaningful statement and branch coverage;
 - affected boundary tests and benchmarks.
 
 **Requires its own evidence and explicit approval:**
+
 - OSAT or PCB supplier release (via Circuit Manufacturing);
 - public activation and release.
 
